@@ -105,7 +105,7 @@ const riskChartOptions = computed(() => {
         return `<div>
           <p style="font-weight:600;font-size:13px;margin:0;color:${palette.tooltipText};">📍 ${params.name}</p>
           <p style="font-size:12px;color:${palette.tooltipSubText};margin:6px 0 0;">
-            城市风险分：<span style="color:${palette.scatterHigh};font-weight:600;">${score}</span>
+            城市风险分：<span style="color:${score > 50 ? palette.scatterHigh : palette.scatterLow};font-weight:600;">${score}</span>
           </p>
         </div>`;
       },

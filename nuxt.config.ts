@@ -53,7 +53,13 @@ export default defineNuxtConfig({
     "@nuxt/ui",
     "nuxt-echarts",
     "@nuxt/image",
+    "@nuxthub/core",
+    "@comark/nuxt",
   ],
+
+  hub: {
+    db: "postgresql", // 明确指定方言
+  },
 
   /**
    * 路由：采用集中式声明，通过 pages:extend hook 注入自定义路由表
@@ -173,6 +179,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     deepseekApiKey: process.env.NUXT_DEEPSEEK_API_KEY || "",
     deepseekBaseUrl: process.env.NUXT_DEEPSEEK_BASE_URL || "https://api.deepseek.com",
+    aiGatewayApiKey: "",
 
     public: {
       appName: "避过",
@@ -216,7 +223,6 @@ export default defineNuxtConfig({
   echarts: {
     renderer: ["canvas"], // 仅使用 canvas 渲染，禁用 SVG 渲染以节省资源
     charts: ["EffectScatterChart"],
-
     components: ["GeoComponent", "TooltipComponent"],
   },
 

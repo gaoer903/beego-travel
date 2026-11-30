@@ -1,6 +1,8 @@
 <template>
   <div class="pb-2">
     <HomeHeroSearch />
+    <!-- 新增AI对话工具 -->
+    <AiChatBox />
     <HomeToolEntries />
 
     <!-- 今日已核实 -->
@@ -25,8 +27,9 @@
 </template>
 
 <script setup lang="ts">
-import type { CityRecord, RiskCitiesResponse } from "~/types";
+import type { CityRecord } from "~/types";
 import { useCitiesStore } from "@stores/citiesStore";
+import AiChatBox from "@components/ai-chat/Index.vue";
 const RiskMap = defineAsyncComponent(() => import("@components/maps/RiskMap.vue"));
 
 const citiesStore = useCitiesStore();

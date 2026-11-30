@@ -13,4 +13,6 @@ export const legacyRoutes: NuxtPage[] = [
   { name: "cases", path: "/cases", file: "@pages/cases/Index.vue" },
   { name: "cases-detail", path: "/cases/:id", file: "@pages/cases/Detail.vue" },
   { name: "blacklist", path: "/blacklist", file: "@pages/blacklist/Index.vue" },
+  { name: "chat", path: "/chat", file: "@pages/chats/Index.vue" },
+  { name: "chat-branch", path: "/chat/:chatId(\S+)", file: "@pages/chats/Index.vue" },
 ];
